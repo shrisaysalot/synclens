@@ -1,0 +1,374 @@
+{
+  "cases": [
+    {
+      "clip": "obama_second",
+      "source_start_s": 70.0,
+      "duration_s": 16,
+      "injected_ms": -240,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3044,
+        "peak_margin": 0.1267,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": null,
+          "peak_correlation": 0.2666,
+          "peak_margin": 0.0183,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 16.0,
+          "offset_ms": -160.0,
+          "peak_correlation": 0.3866,
+          "peak_margin": 0.158,
+          "paired_fraction": 1.0,
+          "status": "estimated"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    },
+    {
+      "clip": "obama_second",
+      "source_start_s": 70.0,
+      "duration_s": 16,
+      "injected_ms": -120,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3043,
+        "peak_margin": 0.1267,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": null,
+          "peak_correlation": 0.2663,
+          "peak_margin": 0.0183,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 16.0,
+          "offset_ms": -40.0,
+          "peak_correlation": 0.3865,
+          "peak_margin": 0.2114,
+          "paired_fraction": 1.0,
+          "status": "estimated"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    },
+    {
+      "clip": "obama_second",
+      "source_start_s": 70.0,
+      "duration_s": 16,
+      "injected_ms": 0,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3048,
+        "peak_margin": 0.1522,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": null,
+          "peak_correlation": 0.267,
+          "peak_margin": 0.0189,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 16.0,
+          "offset_ms": 80.0,
+          "peak_correlation": 0.3867,
+          "peak_margin": 0.2122,
+          "paired_fraction": 1.0,
+          "status": "estimated"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    },
+    {
+      "clip": "obama_second",
+      "source_start_s": 70.0,
+      "duration_s": 16,
+      "injected_ms": 120,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3046,
+        "peak_margin": 0.1759,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": null,
+          "peak_correlation": 0.2668,
+          "peak_margin": 0.0189,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 16.0,
+          "offset_ms": 200.0,
+          "peak_correlation": 0.3867,
+          "peak_margin": 0.375,
+          "paired_fraction": 1.0,
+          "status": "estimated"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    },
+    {
+      "clip": "obama_second",
+      "source_start_s": 70.0,
+      "duration_s": 16,
+      "injected_ms": 240,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3047,
+        "peak_margin": 0.2318,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": null,
+          "peak_correlation": 0.2668,
+          "peak_margin": 0.0238,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 16.0,
+          "offset_ms": 320.0,
+          "peak_correlation": 0.3866,
+          "peak_margin": 0.3848,
+          "paired_fraction": 1.0,
+          "status": "estimated"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    },
+    {
+      "clip": "pau_second",
+      "source_start_s": 180.0,
+      "duration_s": 16,
+      "injected_ms": -240,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3405,
+        "peak_margin": 0.1058,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": -80.0,
+          "peak_correlation": 0.4185,
+          "peak_margin": 0.1056,
+          "paired_fraction": 1.0,
+          "status": "estimated"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 15.96,
+          "offset_ms": null,
+          "peak_correlation": 0.213,
+          "peak_margin": 0.0431,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    },
+    {
+      "clip": "pau_second",
+      "source_start_s": 180.0,
+      "duration_s": 16,
+      "injected_ms": -120,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3404,
+        "peak_margin": 0.106,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": 40.0,
+          "peak_correlation": 0.4188,
+          "peak_margin": 0.1058,
+          "paired_fraction": 1.0,
+          "status": "estimated"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 15.96,
+          "offset_ms": null,
+          "peak_correlation": 0.2127,
+          "peak_margin": 0.0128,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    },
+    {
+      "clip": "pau_second",
+      "source_start_s": 180.0,
+      "duration_s": 16,
+      "injected_ms": 0,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3404,
+        "peak_margin": 0.1058,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": 160.0,
+          "peak_correlation": 0.4188,
+          "peak_margin": 0.1059,
+          "paired_fraction": 1.0,
+          "status": "estimated"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 15.96,
+          "offset_ms": null,
+          "peak_correlation": 0.2127,
+          "peak_margin": 0.011,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    },
+    {
+      "clip": "pau_second",
+      "source_start_s": 180.0,
+      "duration_s": 16,
+      "injected_ms": 120,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3403,
+        "peak_margin": 0.1056,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": 280.0,
+          "peak_correlation": 0.4188,
+          "peak_margin": 0.1186,
+          "paired_fraction": 1.0,
+          "status": "estimated"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 15.96,
+          "offset_ms": null,
+          "peak_correlation": 0.2124,
+          "peak_margin": 0.0108,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    },
+    {
+      "clip": "pau_second",
+      "source_start_s": 180.0,
+      "duration_s": 16,
+      "injected_ms": 240,
+      "overall": {
+        "offset_ms": null,
+        "peak_correlation": 0.3406,
+        "peak_margin": 0.2225,
+        "paired_fraction": 1.0,
+        "status": "ambiguous"
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "offset_ms": null,
+          "peak_correlation": 0.4186,
+          "peak_margin": 0.254,
+          "paired_fraction": 1.0,
+          "status": "search_boundary"
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 15.96,
+          "offset_ms": null,
+          "peak_correlation": 0.2777,
+          "peak_margin": 0.0646,
+          "paired_fraction": 1.0,
+          "status": "ambiguous"
+        }
+      ],
+      "fps": 25.0,
+      "max_lag_ms": 400,
+      "baseline_ms": null,
+      "relative_error_ms": null
+    }
+  ]
+}
